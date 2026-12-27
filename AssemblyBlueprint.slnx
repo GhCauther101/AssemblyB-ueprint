@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="src/Blueprint.Core/Blueprint.Core.csproj" />
+  <Project Path="src/Blueprint.App/Blueprint.App.csproj" />
+  <Project Path="samples/SampleApp/SampleApp.csproj" />
+  <Project Path="tests/Blueprint.Tests/Blueprint.Tests.csproj" />
+</Solution>
